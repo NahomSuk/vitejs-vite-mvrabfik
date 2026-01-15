@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "name": "Quantum - Excellence Commerciale",
+    "version": "1.0",
+    "language": "fr",
+    "totalPillars": 7,
+    "totalSubjects": 20,
+    "personas": [
+      {"id": "ceo", "label": "CEO / Founder", "color": "#FF6B6B"},
+      {"id": "sales-director", "label": "Sales Director", "color": "#4ECDC4"},
+      {"id": "ae", "label": "Account Executive", "color": "#45B7D1"},
+      {"id": "sdr", "label": "SDR / BDR", "color": "#96CEB4"},
+      {"id": "revops", "label": "RevOps", "color": "#FFEAA7"},
+      {"id": "csm", "label": "CSM", "color": "#DDA0DD"},
+      {"id": "marketing", "label": "Marketing", "color": "#98D8C8"}
+    ]
+  },
+  "pillars": [
+    {
+      "id": "gtm",
+      "name": "Stratégie Go-to-Market & Intelligence",
+      "icon": "target",
+      "color": "#FF6B6B",
+      "description": "Définir où jouer, comment gagner, et avec quelle intelligence marché.",
+      "subjects": [
+        {
+          "id": "icpDefinition",
+          "name": "Définition de l'ICP & Segmentation",
+          "personas": ["ceo", "sales-director", "marketing", "revops"],
+          "summary": "L'ICP (Ideal Customer Profile) est le socle de toute stratégie commerciale. Sans définition précise, les équipes dispersent leurs efforts sur des comptes à faible potentiel.",
+          "definitions": [
+            {"term": "ICP", "definition": "Portrait-robot de l'entreprise idéale à cibler : secteur, taille, maturité, stack technologique."},
+            {"term": "TAM / SAM / SOM", "definition": "Total Addressable Market, Serviceable Addressable Market, Serviceable Obtainable Market."},
+            {"term": "Buyer Persona", "definition": "Profil type de l'individu décisionnaire dans le processus d'achat."}
+          ],
+          "pains": [
+            "Pipeline rempli de deals qui ne closent jamais",
+            "Taux de churn élevé sur les clients acquis hors ICP",
+            "Équipes qui chassent tout ce qui bouge",
+            "Désalignement Marketing/Sales sur les leads qualifiés"
+          ],
+          "diagnosticQuestions": [
+            "Quel est le profil de vos 10 meilleurs clients ?",
+            "Quel % de votre pipeline correspond à votre ICP ?",
+            "Vos critères ICP sont-ils documentés ?"
+          ],
+          "frameworks": [
+            {"name": "Matrice ICP Scoring", "description": "Notation pondérée sur critères firmographiques + signaux comportementaux."},
+            {"name": "Jobs-to-be-Done", "description": "Segmenter par cas d'usage / job à accomplir."},
+            {"name": "Tiering ABC", "description": "Classification des comptes en 3 tiers."}
+          ],
+          "bestPractices": [
+            "Analyser les 20% de clients qui génèrent 80% du revenu",
+            "Intégrer des signaux d'intent dans le scoring",
+            "Réviser l'ICP trimestriellement"
+          ],
+          "commonMistakes": [
+            "Définir l'ICP uniquement sur des critères firmographiques",
+            "Ne jamais réviser l'ICP",
+            "ICP trop large par peur de manquer des opportunités"
+          ],
+          "kpis": [
+            {"name": "ICP Win Rate", "target": "> 30%"},
+            {"name": "Pipeline ICP Ratio", "target": "> 70%"},
+            {"name": "ICP LTV/CAC", "target": "> 3:1"}
+          ],
+          "tools": ["Clearbit", "Apollo", "Madkudu", "LinkedIn Sales Navigator"],
+          "leadMagnets": [
+            {"type": "Template", "title": "Matrice de scoring ICP", "description": "Google Sheet avec critères pondérés."},
+            {"type": "Checklist", "title": "15 questions pour valider votre ICP"},
+            {"type": "Benchmark", "title": "ICP Win Rate par secteur B2B"}
+          ],
+          "offerIdeas": [
+            {"type": "Atelier", "title": "ICP Discovery Sprint", "duration": "2 jours"},
+            {"type": "Audit", "title": "Pipeline ICP Fit Analysis"}
+          ]
+        },
+        {
+          "id": "competitiveIntel",
+          "name": "Intelligence Concurrentielle",
+          "personas": ["ceo", "sales-director", "ae", "marketing"],
+          "summary": "Comprendre son environnement concurrentiel pour mieux positionner son offre et gagner les deals compétitifs.",
+          "definitions": [
+            {"term": "Battle Card", "definition": "Fiche synthétique comparant votre offre à un concurrent."},
+            {"term": "Win/Loss Analysis", "definition": "Analyse systématique des deals gagnés et perdus."}
+          ],
+          "pains": [
+            "Deals perdus face à un concurrent non identifié",
+            "AE désarmés face aux objections concurrentielles",
+            "Positionnement flou"
+          ],
+          "diagnosticQuestions": [
+            "Face à quels concurrents perdez-vous le plus souvent ?",
+            "Vos AE connaissent-ils 3 différenciateurs vs chaque concurrent ?"
+          ],
+          "frameworks": [
+            {"name": "Matrice SWOT concurrentielle", "description": "Forces/Faiblesses/Opportunités/Menaces par concurrent."},
+            {"name": "Feature Comparison Matrix", "description": "Comparaison fonctionnelle pondérée."}
+          ],
+          "bestPractices": [
+            "Créer une battle card par concurrent majeur",
+            "Former les AE au competitive selling",
+            "Transformer les objections en arguments de valeur"
+          ],
+          "commonMistakes": [
+            "Dénigrer la concurrence",
+            "Battle cards de 20 pages inutilisables",
+            "Ignorer les concurrents indirects"
+          ],
+          "kpis": [
+            {"name": "Competitive Win Rate", "target": "> 35%"},
+            {"name": "Battle Card Usage", "target": "> 80%"}
+          ],
+          "tools": ["Klue", "Crayon", "Gong"],
+          "leadMagnets": [
+            {"type": "Template", "title": "Battle Card Canvas"},
+            {"type": "Guide", "title": "Win/Loss Analysis Protocol"}
+          ],
+          "offerIdeas": [
+            {"type": "Audit", "title": "Competitive Landscape Mapping"},
+            {"type": "Atelier", "title": "Battle Card Workshop"}
+          ]
+        },
+        {
+          "id": "pricingPackaging",
+          "name": "Pricing & Packaging",
+          "personas": ["ceo", "sales-director", "revops", "marketing"],
+          "summary": "Le pricing est stratégique. Il positionne l'offre, segmente le marché et capture la valeur créée.",
+          "definitions": [
+            {"term": "Value-Based Pricing", "definition": "Tarification basée sur la valeur délivrée, non sur les coûts."},
+            {"term": "Price Metric", "definition": "Unité de facturation (par utilisateur, transaction, etc.)."}
+          ],
+          "pains": [
+            "Prix systématiquement négocié à la baisse",
+            "Clients qui ne upgradent jamais",
+            "Pricing complexe qui rallonge les cycles"
+          ],
+          "diagnosticQuestions": [
+            "Sur quoi est basé votre pricing actuel ?",
+            "Quel est votre taux de discount moyen ?",
+            "Pouvez-vous quantifier le ROI client ?"
+          ],
+          "frameworks": [
+            {"name": "Good-Better-Best", "description": "Structure en 3 tiers."},
+            {"name": "Value Metric Identification", "description": "Identifier la métrique qui aligne prix et valeur."}
+          ],
+          "bestPractices": [
+            "Baser le pricing sur la valeur délivrée",
+            "Créer 3 tiers maximum",
+            "Documenter le ROI client"
+          ],
+          "commonMistakes": [
+            "Changer le pricing trop souvent",
+            "Tiers sans différenciation claire",
+            "Trop de discounts"
+          ],
+          "kpis": [
+            {"name": "ARPA", "target": "Croissance >10%/an"},
+            {"name": "Discount Rate", "target": "< 15%"}
+          ],
+          "tools": ["ProfitWell", "Paddle"],
+          "leadMagnets": [
+            {"type": "Calculator", "title": "Simulateur de Pricing SaaS"}
+          ],
+          "offerIdeas": [
+            {"type": "Atelier", "title": "Value-Based Pricing Workshop"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "name": "Architecture du Sales Process & Méthodologie",
+      "icon": "layers",
+      "color": "#4ECDC4",
+      "description": "Structurer le cycle de vente, qualifier efficacement et piloter le pipeline.",
+      "subjects": [
+        {
+          "id": "salesProcess",
+          "name": "Design du Sales Process",
+          "personas": ["sales-director", "revops", "ae"],
+          "summary": "Un process de vente bien designé est le système nerveux de l'organisation commerciale.",
+          "definitions": [
+            {"term": "Sales Stage", "definition": "Étape du cycle de vente avec critères d'entrée/sortie objectifs."},
+            {"term": "Exit Criteria", "definition": "Conditions vérifiables pour passer d'une étape à la suivante."},
+            {"term": "Sales Velocity", "definition": "(Nb opps × Win rate × Deal size) / Cycle length"}
+          ],
+          "pains": [
+            "Pipeline gonflé avec des deals qui stagnent",
+            "Incapacité à prévoir le closing",
+            "Chaque commercial a son propre processus"
+          ],
+          "frameworks": [
+            {"name": "MEDDIC / MEDDPICC", "description": "Méthodologie de qualification avec critères objectifs."},
+            {"name": "Sandler", "description": "Qualification mutuelle centrée sur la douleur."}
+          ],
+          "bestPractices": [
+            "Définir 5-7 étapes maximum",
+            "Associer des critères de sortie vérifiables",
+            "Réviser le process trimestriellement"
+          ],
+          "kpis": [
+            {"name": "Forecast Accuracy", "target": "> 80%"},
+            {"name": "Stage Conversion Rate", "target": "> 40%"}
+          ],
+          "leadMagnets": [
+            {"type": "Template", "title": "Sales Process Blueprint"},
+            {"type": "Calculator", "title": "Sales Velocity Calculator"}
+          ]
+        },
+        {
+          "id": "qualification",
+          "name": "Qualification & Discovery",
+          "personas": ["ae", "sdr", "sales-director"],
+          "summary": "La qualification est le moment de vérité. Un bon discovery identifie la douleur et les enjeux business.",
+          "definitions": [
+            {"term": "Discovery Call", "definition": "Premier appel approfondi pour comprendre contexte et douleurs."},
+            {"term": "Business Case", "definition": "Justification économique de l'investissement."}
+          ],
+          "pains": [
+            "Discovery superficiels",
+            "Trop de temps sur des deals non qualifiés",
+            "Pas de business case solide"
+          ],
+          "frameworks": [
+            {"name": "SPIN Selling", "description": "Situation, Problem, Implication, Need-payoff."},
+            {"name": "Gap Selling", "description": "Identifier le gap entre état actuel et état désiré."}
+          ],
+          "kpis": [
+            {"name": "Discovery to Qualified", "target": "> 50%"},
+            {"name": "Ghost Rate", "target": "< 20%"}
+          ],
+          "leadMagnets": [
+            {"type": "Template", "title": "50 questions de discovery B2B"}
+          ]
+        },
+        {
+          "id": "prospection",
+          "name": "Prospection & Outbound",
+          "personas": ["sdr", "ae", "sales-director"],
+          "summary": "La prospection est le moteur de croissance. L'excellence repose sur la pertinence et la personnalisation.",
+          "definitions": [
+            {"term": "Cold Outreach", "definition": "Prise de contact sans relation préalable."},
+            {"term": "Sequence", "definition": "Série de touchpoints planifiés sur une période."}
+          ],
+          "pains": [
+            "Taux de réponse en chute",
+            "Cold calls qui n'aboutissent pas",
+            "Messages génériques"
+          ],
+          "frameworks": [
+            {"name": "Triple Touch", "description": "Email + Call + Social combinés."},
+            {"name": "BASHO", "description": "Approche hyper-personnalisée."}
+          ],
+          "kpis": [
+            {"name": "Reply Rate", "target": "> 5%"},
+            {"name": "Meeting Booked Rate", "target": "> 2%"}
+          ],
+          "leadMagnets": [
+            {"type": "Template", "title": "10 séquences outbound qui convertissent"},
+            {"type": "Script", "title": "Cold Call Opening Script"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revops",
+      "name": "Revenue Operations & Stack Technologique",
+      "icon": "bar-chart",
+      "color": "#45B7D1",
+      "description": "Aligner les données, les outils et les process pour une croissance prévisible.",
+      "subjects": [
+        {
+          "id": "crmMastery",
+          "name": "CRM & Data Quality",
+          "personas": ["revops", "sales-director", "ae"],
+          "summary": "Le CRM est le système d'information commercial. Sans données fiables, pas de pilotage possible.",
+          "kpis": [
+            {"name": "Data Completeness", "target": "> 90%"},
+            {"name": "CRM Adoption Rate", "target": "> 95%"}
+          ],
+          "leadMagnets": [
+            {"type": "Checklist", "title": "CRM Data Quality Scorecard"}
+          ]
+        },
+        {
+          "id": "forecasting",
+          "name": "Forecasting & Pipeline Management",
+          "personas": ["sales-director", "revops", "ceo"],
+          "summary": "Le forecast n'est pas de la voyance mais une discipline de pilotage.",
+          "kpis": [
+            {"name": "Forecast Accuracy", "target": "> 85%"},
+            {"name": "Coverage Ratio", "target": "3x minimum"}
+          ],
+          "leadMagnets": [
+            {"type": "Template", "title": "Forecast Model Template"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talent",
+      "name": "Talent Management & Sales Enablement",
+      "icon": "users",
+      "color": "#96CEB4",
+      "description": "Recruter, former et retenir les meilleurs commerciaux.",
+      "subjects": [
+        {
+          "id": "salesHiring",
+          "name": "Recrutement Commercial",
+          "personas": ["ceo", "sales-director"],
+          "summary": "Recruter des commerciaux est l'investissement le plus critique. Une erreur coûte 6-12 mois de salaire.",
+          "kpis": [
+            {"name": "12-Month Retention", "target": "> 80%"},
+            {"name": "Time to Full Ramp", "target": "< 6 mois"}
+          ],
+          "leadMagnets": [
+            {"type": "Template", "title": "Sales Scorecard Template"},
+            {"type": "Guide", "title": "20 questions pour recruter un AE"}
+          ]
+        },
+        {
+          "id": "coaching",
+          "name": "Coaching & Développement",
+          "personas": ["sales-director", "ae", "sdr"],
+          "summary": "Le coaching est le levier de performance le plus sous-utilisé.",
+          "kpis": [
+            {"name": "Coaching Time Ratio", "target": "> 30%"},
+            {"name": "Skill Progression", "target": "+20%/trimestre"}
+          ],
+          "leadMagnets": [
+            {"type": "Template", "title": "1:1 Meeting Template"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "performance",
+      "name": "Performance & Incentives",
+      "icon": "award",
+      "color": "#FFEAA7",
+      "description": "Motiver, mesurer et récompenser la performance commerciale.",
+      "subjects": [
+        {
+          "id": "compensation",
+          "name": "Rémunération Variable & Incentives",
+          "personas": ["ceo", "sales-director", "revops"],
+          "summary": "La rémunération variable est le langage avec lequel l'entreprise communique ses priorités.",
+          "kpis": [
+            {"name": "Quota Attainment", "target": "60-70%"},
+            {"name": "Top Performer Retention", "target": "> 90%"}
+          ],
+          "leadMagnets": [
+            {"type": "Calculator", "title": "OTE Calculator"},
+            {"type": "Benchmark", "title": "Sales Compensation Benchmarks 2024"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expansion",
+      "name": "Expansion & Customer Success",
+      "icon": "rocket",
+      "color": "#DDA0DD",
+      "description": "Maximiser la valeur client par la rétention et l'expansion.",
+      "subjects": [
+        {
+          "id": "customerSuccess",
+          "name": "Customer Success & Rétention",
+          "personas": ["csm", "sales-director", "ceo"],
+          "summary": "Le Customer Success est une fonction stratégique. Dans un modèle récurrent, la rétention est le premier driver.",
+          "kpis": [
+            {"name": "Net Revenue Retention", "target": "> 110%"},
+            {"name": "Gross Revenue Retention", "target": "> 90%"}
+          ],
+          "leadMagnets": [
+            {"type": "Calculator", "title": "NRR Calculator"},
+            {"type": "Template", "title": "Health Score Framework"}
+          ]
+        },
+        {
+          "id": "upsellCrosssell",
+          "name": "Upsell & Cross-sell",
+          "personas": ["csm", "ae", "sales-director"],
+          "summary": "L'expansion est le levier de croissance le plus efficient (CAC quasi nul).",
+          "kpis": [
+            {"name": "Expansion Revenue %", "target": "> 30%"},
+            {"name": "Expansion Rate", "target": "> 20%"}
+          ],
+          "leadMagnets": [
+            {"type": "Template", "title": "Account Mapping Template"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "IA & Automatisation Disruptive",
+      "icon": "cpu",
+      "color": "#FF8C94",
+      "description": "Exploiter l'IA pour amplifier la performance commerciale.",
+      "subjects": [
+        {
+          "id": "aiSales",
+          "name": "IA Générative pour les Sales",
+          "personas": ["sales-director", "ae", "sdr", "revops"],
+          "summary": "L'IA générative transforme le quotidien commercial : personnalisation à l'échelle, analyse conversationnelle.",
+          "kpis": [
+            {"name": "Time Saved per Week", "target": "> 5h"},
+            {"name": "AI Adoption Rate", "target": "> 80%"}
+          ],
+          "leadMagnets": [
+            {"type": "Guide", "title": "50 prompts pour les commerciaux"},
+            {"type": "Checklist", "title": "AI Readiness Assessment"}
+          ]
+        },
+        {
+          "id": "automation",
+          "name": "Automatisation des Workflows",
+          "personas": ["revops", "sales-director", "sdr"],
+          "summary": "L'automatisation libère du temps pour les activités à forte valeur ajoutée.",
+          "kpis": [
+            {"name": "Time Saved", "target": "> 10h/équipe"},
+            {"name": "Error Rate", "target": "< 1%"}
+          ],
+          "leadMagnets": [
+            {"type": "Checklist", "title": "20 workflows sales à automatiser"}
+          ]
+        }
+      ]
+    }
+  ]
+}
